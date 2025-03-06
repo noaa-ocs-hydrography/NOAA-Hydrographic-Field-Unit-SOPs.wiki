@@ -249,6 +249,11 @@ These items are not requirements, but you may find them to be useful references 
 * Backscatter calibration analysis and results  
 * Screenshots of all settings after HSRR 
 
+
+
+
+BLAH BLAH BLAH RUN A BIST TEST and then run the plotter toold for BIST[PLOTTER TOOL](https://github.com/oceanmapping/community/wiki/Assessment-Tools#bist-plotter)
+
 # **Resources & References** {#resources-&-references}
 
 Links embedded throughout
