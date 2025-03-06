@@ -1,4 +1,4 @@
-Before creating a line plan(Link to Line Plan), the Project Instructions(LINK) should be reviewed for any required methodology, line
+Before creating a [Line Plan](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/wiki/Line-Plan)(Link to Line Plan), the Project Instructions(LINK) should be reviewed for any required methodology, line
 spacing, or coverage requirements. Besides Project Instruction requirements, factors such as general
 bathymetry, traffic patterns, shoreline features, currents, prevailing weather, and sea states, and distance from
 GNSS base stations should also be considered during line plan creation. New features discovered during
