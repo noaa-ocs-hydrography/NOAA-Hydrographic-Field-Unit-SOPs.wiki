@@ -4133,6 +4133,8 @@ hypothesis edits exist only in the context of a single grid and will be lost if 
 CUBE is also implemented in a variety of hydrographic software packages such as Kongsberg Maritime, Triton-
 Imaging, QPS, HyPack, and Reson.
 
+Examples on how to use CARIS CUBE in SOP's from NOAA Field units: [Ferdinad Hassler CUBE SOP 2023](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/blob/main/NOAA_SOPs/Deliverables/FH_Deliverables/Creating%20CUBE%20Surfaces_Caris.pdf)
+
 ##### 4.2.1.1.1.1 CUBE PARAMETERS
 
 There is a small parameter file called “CUBEParams.xml” that is referenced in the HIPS environment. The
