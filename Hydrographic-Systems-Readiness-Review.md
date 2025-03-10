@@ -64,7 +64,7 @@ competition of HSRR. Included in the compressed folder should be:
 * Kongsberg SIS
 * Castaway
 
-Patch Test files:
+[Patch Test](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) files:
 * Planned line files (ESRI Shape files or .lnw Hypack files)
 * Bathymetric surface (.bag) from data
 
