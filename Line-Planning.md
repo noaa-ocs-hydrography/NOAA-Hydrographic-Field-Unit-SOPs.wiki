@@ -22,6 +22,8 @@ Acquisition requirements vary depending upon the data category and the type of e
 
 [Thomas Jefferson 2022 SOP on Line Spacing](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/blob/main/NOAA_SOPs/Planning/2022%20-%20How%20to%20calculate%20LINE%20SPACING%20101.pdf)
 
+## Mainscheme (MBES, SSS, or SBES)
+
 ### MBES Line Spacing
 
 #### Set Line Spacing
@@ -66,6 +68,16 @@ resolution, higher grazing-angle MBES backscatter imagery.
 | 25 |  2-4   | 40 |
 
 ## Holiday Line Plan
+
+
+
+
+
+## Holidays (MBES, SSS or SBES)
+## Crosslines (MBES or SBES)
+## Developments (MBES or SBES)
+## Bathymetric Splits
+## Special Circumstances
 
 ## Software for Line Planning
 
