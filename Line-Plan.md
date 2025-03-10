@@ -1,6 +1,22 @@
-What is Line Planning
+Before creating a line plan, the Project Instructions should be reviewed for any required methodology, line
+spacing, or coverage requirements. Besides Project Instruction requirements, factors such as general
+bathymetry, traffic patterns, shoreline features, currents, prevailing weather, and sea states, and distance from
+GNSS base stations should also be considered during line plan creation. New features discovered during
+operations may warrant additional adjustments to line plans as the survey progresses. It should be noted that
+survey limits are subject to revision based upon command decisions and/or requirements for safe vessel
+operation. Any significant survey limit adjustments should be coordinated through the project manager.
+Line plans used for data acquisition can be classified into the following categories. Safety should never be
+compromised for the sole purpose of following a line plan:
 
-Why would someone line plan?
+* Mainscheme (MBES, SSS, or SBES)
+* Holidays (MBES, SSS or SBES)
+* Crosslines (MBES or SBES)
+* Developments (MBES or SBES)
+* Bathymetric Splits
+* Target Files
+* Special Circumstances
+
+Acquisition requirements vary depending upon the data category and the type of equipment used. 
 
 ## Line Planning with Hypack
 
