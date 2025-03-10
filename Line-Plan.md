@@ -1,3 +1,11 @@
-sdhfasdf
+What is Line Planning
 
-[hypack is a great software for line planning](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/wiki/Line-Planning-with-Hypack)
+Why would someone line plan?
+
+## Line Planning with Hypack
+
+Hypack is ____. Within hypack it is possible to create a line plan....
+
+
+Line Planning SOP:
+NOAA Ship Thomas Jefferson - Hypack version 2018-2025
