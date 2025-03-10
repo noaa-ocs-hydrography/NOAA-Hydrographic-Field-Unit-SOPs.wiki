@@ -64,9 +64,9 @@ Version number of hydrographic systems (as applicable)
 * Kongsberg SIS
 * Castaway
 
-● Patch Test files:
-○ Planned line files
-○ Bathymetric surface (.bag) from data
+Patch Test files:
+* Planned line files (ESRI Shape files or .lnw Hypack files)
+* Bathymetric surface (.bag) from data
 
 ● Reference Surface file:
 ○ Bathymetric Surface (.bag)
