@@ -69,17 +69,53 @@ resolution, higher grazing-angle MBES backscatter imagery.
 
 ## Holiday Line Plan
 
+Holidays are described in the HSSD and are defined as gaps in mainscheme data or areas where accuracy
+requirements have not been met. Holidays may be caused by various events such as vessel maneuvering, survey
+equipment problems, unexpected shoals, or rejection of poor quality data during post-processing.
+Holiday line plans are typically developed to address these data gaps as mainscheme acquisition progresses
+rather than at the end of mainscheme operations. This practice will minimize the transit time required to revisit
+each area of the survey with a holiday and the time required to acquire, process, and manage additional sound
+speed profiles. If the field unit uses a real-time coverage map during mainscheme data acquisition, most holidays
+should be identified and collected before ceasing operations that day, thus increasing survey efficiency.
+When estimating time to complete a survey, additional time should be allocated to ensure data coverage is
+adequate for the required coverage. A general rule of thumb for survey planning is holiday collection will use
+about 1% of the total time to complete the survey. 
 
 
-
-
-## Holidays (MBES, SSS or SBES)
 ## Crosslines (MBES or SBES)
-## Developments (MBES or SBES)
-## Bathymetric Splits
-## Special Circumstances
 
-## Software for Line Planning
+Crossline data are used to identify any systematic data problems by comparing the crosslines to mainscheme
+data (Figure 2-2). As much as possible, crosslines should be independent of the main-scheme lines of which
+they check. Different systems, vessels, times, and days should be used for crossline data acquisition to help
+identify any vessel-to-vessel system errors.
+Crossline comparisons can call attention to a variety of vessel, tidal, and positional errors. Collecting crossline
+data before mainscheme data collection allows the hydrographer to determine data issues early. It also offers a reconnaissance of the survey area at the start of acquisition. Collecting crossline data after mainscheme data
+ensures that the crosslines do run perpendicular to mainscheme coverage. Regardless of when crosslines are
+collected, the hydrographer should ensure that the proper amount of required crossline coverage is collected.
+Crossline data may not agree well with mainscheme soundings if acquired in areas of irregular submarine relief
+and/or if SBES systems are used. In rocky areas, large depth differences may occur over small horizontal
+distances, making a small positioning error appear to be a large depth error. This effect is often noted when
+using SBES systems due to the large beam footprint.
+
+## Developments (MBES or SBES)
+
+A development is performed to either obtain a least depth over a known point feature or further define an areabased feature such as a shoal. Typically, dense MBES data are acquired for developments although multiple
+SBES lines can be appropriate. If an SBES system is used to determine the least depth on a point feature, several
+parallel lines should be run over the feature until the hydrographer is confident that the least depth is recorded,
+or it is not safe to survey further (Figure 2-3).
+
+Conducting developments during high stages of tide will improve MBES efficiency and may also provide
+increased vessel safety by maximizing under-keel clearance. If development lines are created to be run during
+a specific tide range, the hydrographer must be certain to convey this information to the vessel crew that will
+be acquiring the data.
+
+When developing point features, least depths should be acquired using the center region of the MBES swath,
+typically 45° or less off the nadir. This section of the MBES swath will have fewer errors because of refraction
+or side lobe interference than the outer beams. It is recommended that, during development acquisition, a
+confidence swath be run in an orthogonal direction to the primary development lines. A common MBES
+development line plan may appear to be an assortment of “H” or “+” patterns over numerous features. 
+
+
 
 ### Hypack
 
