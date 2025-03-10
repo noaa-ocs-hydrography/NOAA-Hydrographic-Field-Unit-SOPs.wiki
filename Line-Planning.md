@@ -28,7 +28,7 @@ Acquisition requirements vary depending upon the data category and the type of e
 
 #### Set Line Planning
 
-### SSS Line Spacing
+### SSS Line Planning
 
 Side scan sonar data quality will inherently degrade both at nadir and at outer ranges. Because of this
 characteristic, line plans for the second 100% should be either offset or oriented differently than the first 100%.
