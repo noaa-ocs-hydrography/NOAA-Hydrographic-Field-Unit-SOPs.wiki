@@ -8,7 +8,7 @@ operation. Any significant survey limit adjustments should be coordinated throug
 Line plans used for data acquisition can be classified into the following categories. Safety should never be
 compromised for the sole purpose of following a line plan:
 
-* Mainscheme (MBES, SSS, or SBES)
+* Mainscheme ([MBES](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/wiki/Line-Planning#MBES-line-planning), [SSS](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/wiki/Line-Planning#sss-line-planning), or SBES)
 * Holidays (MBES, SSS or SBES)
 * Crosslines (MBES or SBES)
 * Developments (MBES or SBES)
@@ -24,9 +24,9 @@ Acquisition requirements vary depending upon the data category and the type of e
 
 ## Mainscheme (MBES, SSS, or SBES)
 
-### MBES Line Spacing
+### MBES Line Planning
 
-#### Set Line Spacing
+#### Set Line Planning
 
 ### SSS Line Spacing
 
