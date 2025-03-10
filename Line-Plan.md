@@ -27,11 +27,6 @@ Acquisition requirements vary depending upon the data category and the type of e
 1. Line Spacing= 1.6 x Range Scale (RS)
 2. Towfish height range = 8-20% Range Scale (RS)
  
- height range (m) 
-100 8-20 160
-75 6-15 120
-50 4-10 80
-25 2-5 4
 
 | Range Scale (m)             | height range (m) | Line Spacing (m) |
 | :---------------- | :------: | ----: |
