@@ -24,6 +24,8 @@ Acquisition requirements vary depending upon the data category and the type of e
 
 ### MBES Line Spacing
 
+#### Set Line Spacing
+
 ### SSS Line Spacing
 
 Side scan sonar data quality will inherently degrade both at nadir and at outer ranges. Because of this
