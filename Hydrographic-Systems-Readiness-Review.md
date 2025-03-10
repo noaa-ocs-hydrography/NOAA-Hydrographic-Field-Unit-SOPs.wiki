@@ -65,7 +65,7 @@ competition of HSRR. Included in the compressed folder should be:
 * Castaway
 
 [Patch Test](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) files:
-* Planned line files (ESRI Shape files or .lnw Hypack files)
+* [Planned Line Files](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/wiki/Line-Plan) (ESRI Shape files or .lnw Hypack files)
 * Bathymetric surface (.bag) from data
 
 ● Reference Surface file:
