@@ -78,7 +78,7 @@ competition of HSRR. Included in the compressed folder should be:
 ○ Individual sonar file (*.all, .r2s, .HSX)
 ```
 ```
-● A complete Built-In Self-Test (BIST) while the vessel is not moving through the water.
+● A complete [Built-In Self-Test (BIST)](https://github.com/oceanmapping/community/wiki/Assessment-Tools#collecting-bists) while the vessel is not moving through the water.
 ```
 A digitally signed HSRR memo should be sent to ocs.hsrr@noaa.gov. Files should be named using the following
 format <UNITNAME_HSRR_MMDDYYYY.pdf>. For additional HSRR memos, add Addendum or
