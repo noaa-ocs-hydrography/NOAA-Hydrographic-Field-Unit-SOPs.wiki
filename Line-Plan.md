@@ -24,6 +24,32 @@ Acquisition requirements vary depending upon the data category and the type of e
 
 ### SSS Line Spacing
 
+Side scan sonar data quality will inherently degrade both at nadir and at outer ranges. Because of this
+characteristic, line plans for the second 100% should be either offset or oriented differently than the first 100%.
+Alternatively, offsetting 200% lines by ½ of the line spacing for the first 100% lines achieves object detection
+quality.
+
+The line spacing necessary to obtain 100% SSS coverage is dependent upon the effective range scale, achievable
+positional accuracy, and any positioning errors inherent to a towed system. Range scale refers to the
+athwartships distance ensonified on each side of the towfish. Thus, range scale equals one half of the total swath
+ensonified. A good rule of thumb to obtain complete coverage is to plan survey line spacing at 1.6 x Range
+Scale, allowing for an overlap of 40% of the range scale (20% of the total swath) between adjacent swaths.
+Generally, the SSS range scale is chosen for maximum survey efficiency. The sonar should be maintained at an
+altitude of 8–20% of the range scale during acquisition; thus, water depth will determine an upper range scale
+limit of a particular survey area. However, the hydrographer should also consider the system configuration
+(towed, hull or pole mounted) and if a minimum sonar depth will be necessary to avoid water column
+disturbances such as propeller wash. Based on the chosen range scale’s corresponding ping rate, vessel speed
+should be adjusted to ensure that data are sufficient to meet coverage requirements as indicated in the project
+instructions.
+
+Multibeam backscatter imagery is not considered equivalent to or a replacement for side scan sonar imagery.
+Side scan sonar provides low grazing-angle imagery that enables identification of features not visible in lower
+resolution, higher grazing-angle MBES backscatter imagery.
+
+
+***
+
+
 1. Line Spacing= 1.6 x Range Scale (RS)
 2. Towfish height range = 8-20% Range Scale (RS)
  
