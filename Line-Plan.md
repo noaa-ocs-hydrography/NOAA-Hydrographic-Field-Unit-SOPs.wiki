@@ -63,7 +63,9 @@ resolution, higher grazing-angle MBES backscatter imagery.
 
 ## Holiday Line Plan
 
-## Line Planning with Hypack
+## Software for Line Planning
+
+### Hypack
 
 Hypack is ____. Within hypack it is possible to create a line plan....
 
