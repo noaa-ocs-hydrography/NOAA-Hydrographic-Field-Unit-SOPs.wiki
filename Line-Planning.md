@@ -121,6 +121,14 @@ development line plan may appear to be an assortment of “H” or “+” patte
 
 Hypack is ____. Within hypack it is possible to create a line plan....
 
+[THE SOP!!!] (https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/blob/main/NOAA_SOPs/Planning/HYPACK/2022%20-%20How%20to%20create%20a%20LINE%20PLAN%20in%20HYPACK.pdf)
 
+
+
+
+
+
+***
+Sources and Addtional SOP's for refrances
 Line Planning SOP:
 [NOAA Ship Thomas Jefferson - Hypack version 2018-2025](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/blob/main/NOAA_SOPs/Planning/HYPACK/2022%20-%20How%20to%20create%20a%20LINE%20PLAN%20in%20HYPACK.pdf)
