@@ -4,7 +4,7 @@
   * “Tx Channels” test pings the sonar (be careful\!)  
   * When the sonar is out of the water, any reported noise levels are not useful
 
-(IMAGE)
+![](https://github.com/noaa-ocs-hydrography/NOAA-Hydrographic-Field-Unit-SOPs/blob/main/Images/3.5/BIST.png)
 
 * BIST Tests:  
   * 1st Test: CPU Control Processor  
