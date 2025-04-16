@@ -1,12 +1,10 @@
-BIST Guide
-
 * Goal: Detect errors and locate failed modules  
-* BISTs check temperature, voltage, communicate, and firmware for each component and module.  
+* [BISTs](https://github.com/oceanmapping/community/wiki/Assessment-Tools#bist-plotter) check temperature, voltage, communicate, and firmware for each component and module.  
 * Notes:  
   * “Tx Channels” test pings the sonar (be careful\!)  
   * When the sonar is out of the water, any reported noise levels are not useful
 
-![][image1]
+(IMAGE)
 
 * BIST Tests:  
   * 1st Test: CPU Control Processor  
